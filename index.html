@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pagina</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        .product-1 {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .product-1:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+        }
+        
+        #modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.8);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        #modal-content {
+            display: flex;
+            flex-direction: row;
+            max-width: 90%;
+            max-height: 90%;
+            background: rgba(255, 255, 255, 0.9); 
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        #modal-img {
+            flex: 1;
+            max-width: 50%;
+            object-fit: cover;
+            border-radius: 10px 0 0 10px;
+        }
+        #modal-text {
+            flex: 1;
+            padding: 20px;
+            overflow-y: auto;
+            background: rgba(0, 0, 0, 0.8);
+            color: white; 
+        }
+        @media (max-width: 768px) {
+            #modal-content {
+                flex-direction: column;
+            }
+            #modal-img {
+                max-width: 100%;
+                border-radius: 10px 10px 0 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    
+    <header class="header" id="header">
+
+        <div class="menu container">
+            <a href="#" class="logo"></a>
+            <input type="checkbox" id="menu" />
+            <label for="menu">
+                <img src="imagenes/menu.jpeg" class="menu-icono" alt="menu"> 
+            </label>
+            <nav class="navbar">
+                
+            </nav>
+        </div>
+
+        <div class="header-content container">
+            <div class="header-txt">
+                <h1>Escuela <span>Bosque</span> </h1>
+                <p>
+                    La propuesta de la escuela bosque del TESJI de Jilotepec se centra en la plantación de árboles 
+                    y la educación ambiental. Parte de Estrategia Estatal de Restauración Hidrológico-Forestal 
+                    2025, busca transformar cada escuela en un bosque y motivar a los estudiantes a convertirse en agentes de 
+                    cambio ambiental. El concepto central es "cada niño un árbol, cada escuela un bosque", promovido por la 
+                    Gobernadora Delfina Gómez Álvarez.
+
+                </p>
+
+                <div class="butons">
+                    <a href="#especies" class="btn-1">Especies</a>
+                    <a href="https://github.com/hmaily099-rgb/Escuela-Bosque-.git" target="_blank">Acceder a mi página web</a>
+
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <section class="popular container">
+
+    </section>
+
+    <main class="product container" id="especies">
+
+        <h2>Especies Arbóreas</h2>
+
+        <div class="product-content">
+
+            <div class="product-1">
+                <img src="imagenes/img 1.png" alt="Peral" onclick="openModal(this)">
+                <div class="product-txt">
+                    <h3>Peral <br> Nombre cientifico: <br>   Pyrus communis</h3>
+                    <div class="price">
+                        <p>Altura: entre 10 y 20 metros.<br>
+
+Tronco: recto, con corteza gris o marrón.<br>
+Hojas: verdes, ovaladas, con bordes finamente dentados.<br>
+Flores: blancas o rosadas, aparecen en primavera.<br>
+Longevidad: puede vivir más de 50 años.<br>
+Forma característica alargada.
+
+Sabor dulce y jugoso.<br>
+Rico en agua, fibra, vitamina C y potasio.<br>
+Se consume fresco, en jugos, postres y conservas.
+
+</p>
+                        
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-1">
+                <img src="imagenes/img 2.png" alt="Durazno" onclick="openModal(this)">
+                <div class="product-txt">
+                    <h3>Drurazno <br> Nombre cientifico: <br>   Prunus persica </h3>
+                    <div class="price">
+                        <p>Altura: entre 3 y 6 metros.<br>
+Tronco: delgado, con corteza grisácea.<br>
+Hojas: alargadas, lanceoladas y de color verde intenso.<br>
+Flores: rosadas o rosado intenso, aparecen en primavera.<br>
+Vida útil: de 15 a 25 años. <br>
+
+Fruto redondo con piel aterciopelada.<br>
+Pulpa amarilla o blanca, jugosa y dulce.<br>
+Rico en vitaminas A, C y E, fibra y antioxidantes.<br>
+Se consume fresco, en almíbar, jugos y postres.
+</p>
+                        
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-1">
+                <img src="imagenes/img 3.png" alt="Limón" onclick="openModal(this)">
+                <div class="product-txt">
+                    <h3>Limon <br> Nombre cientifico: <br> Citrus limon</h3>
+                    <div class="price">
+                        <p>Altura: entre 3 y 6 metros.<br>
+
+Tronco: leñoso, con ramas espinosas.<br>
+Hojas: verdes, brillantes y aromáticas.<br>
+Flores: blancas con tonos violetas, muy aromáticas<br>
+Producción: puede dar frutos varias veces al año.<br>
+Forma ovalada o redonda.<br>
+Sabor ácido.<br>
+Rico en vitamina C, antioxidantes y aceites esenciales.<br>
+Muy usado en bebidas, alimentos y medicina tradicional.
+</p>
+                        
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-1">
+                <img src="imagenes/img 4.png" alt="Cedro" onclick="openModal(this)">
+                <div class="product-txt">
+                    <h3>Cedro <span>(Ciprés)</span> <br>Nombre cientifico: <br>Cupressus sp</h3>
+                    <div class="price">
+                        <p>Altura: entre 20 y 30 metros.<br>
+Tronco: recto y delgado.<br>
+Corteza: gris o marrón, se desprende en tiras.<br>
+Hojas: pequeñas, en forma de escamas, siempre verdes.<br>
+Forma: cónica o columnar.<br>
+Longevidad: puede vivir más de 100 años.
+</p>
+                        
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-1">
+                <img src="imagenes/img 5.png" alt="Pino Ayacahuite" onclick="openModal(this)">
+                <div class="product-txt">
+                    <h3>Pino Ayacahuite <br> Nombre cientifico: <br> Pinaceae</h3>
+                    <div class="price">
+                        <p>Altura: entre 25 y 40 metros.<br>
+Tronco: recto y robusto.<br>
+Corteza: grisácea a café, fisurada con la edad.<br>
+Hojas (acículas): largas y delgadas (hasta 30 cm), agrupadas en fascículos de 5.<br>
+Conos: grandes y colgantes, de hasta 40 cm de largo.<br>
+Longevidad: puede vivir más de 100 años.
+</p>
+                        
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-1">
+                <img src="imagenes/img 6.png" alt="Higo" onclick="openModal(this)">
+                <div class="product-txt">
+                    <h3>Higo <br> <span>Nombre cientifico:</span> <br> Ficus carica</h3>
+                    <div class="price">
+                        <p>Altura: entre 3 y 10 metros<br>
+Tronco: corto y retorcido, con corteza gris.<br>
+Hojas: grandes, verdes, ásperas y con forma lobulada.<br>
+Raíz: profunda y resistente.<br>
+Vida útil: puede vivir varias décadas.<br>
+Puede ser verde, morado o negro.<br>
+Pulpa dulce y suave con pequeñas semillas.<br>
+Rico en fibra, calcio, potasio y antioxidantes.<br>
+Se consume fresco o seco.
+</p>
+                        
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <section class="contact container" id="contact">
+        <h2>Contacto</h2>
+        <p><strong>Dirección:</strong> Carretera Jilotepec - Chapa de Mota Km. 6.5 </p>
+        <p><strong>Teléfono:</strong> 761 734 4325</p>
+        <p><strong>Email:</strong> dir_djilotepec@tecnm.mx</p>
+        
+        
+    </section>
+
+    <footer class="footer container">
+        <div class="link">
+            <a href="#header" class="btn-1">Inicio</a>
+            <a href="https://github.com/hmaily099-rgb/Escuela-Bosque-.git" target="_blank">Acceder a mi página web</a>
+        </div>
+
+        
+    </footer>
+
+    
+    <div id="modal" onclick="closeModal()">
+        <div id="modal-content">
+            <img id="modal-img" src="" alt="Imagen ampliada">
+            <div id="modal-text"></div>
+        </div>
+    </div>
+
+    <script>
+        
+        function openModal(element) {
+            const imgSrc = element.src;
+            const textContent = element.nextElementSibling.innerHTML;
+            document.getElementById('modal-img').src = imgSrc;
+            document.getElementById('modal-text').innerHTML = textContent;
+            document.getElementById('modal').style.display = 'flex';
+        }
+
+        
+        function closeModal() {
+            document.getElementById('modal').style.display = 'none';
+        }
+    </script>
+</body>
+</html>
